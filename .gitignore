@@ -1,0 +1,15 @@
+# Compiled Mojo binaries
+example
+test2
+test_return
+
+# Pixi environment
+.pixi/
+
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+
+# macOS
+.DS_Store

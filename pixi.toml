@@ -1,0 +1,25 @@
+[workspace]
+name = "mojo-vllm"
+channels = ["https://conda.modular.com/max-nightly", "conda-forge"]
+platforms = ["osx-arm64"]
+version = "0.1.0"
+
+[tasks]
+example = "mojo run example.mojo"
+test-unit = "mojo run -I . tests/test_sampling_params.mojo && mojo run -I . tests/test_sequence.mojo && mojo run -I . tests/test_block_manager.mojo"
+test-config = "mojo run -I . tests/test_config.mojo"
+test-inference = "mojo run -I . tests/test_inference.mojo"
+test = "mojo run -I . tests/test_sampling_params.mojo && mojo run -I . tests/test_sequence.mojo && mojo run -I . tests/test_block_manager.mojo && mojo run -I . tests/test_config.mojo && mojo run -I . tests/test_inference.mojo"
+
+[dependencies]
+mojo = ">=0.26.2.0.dev2026022505,<0.27"
+python = ">=3.12"
+
+[pypi-dependencies]
+torch = ">=2.3"
+transformers = ">=4.51"
+safetensors = ">=0.4"
+numpy = ">=1.26"
+psutil = ">=5.9"
+xxhash = ">=3.4"
+tqdm = ">=4.0"
