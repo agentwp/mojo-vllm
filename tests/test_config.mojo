@@ -117,7 +117,6 @@ fn test_invalid_model_path_raises() raises:
 def main():
     var passed = 0
     var failed = 0
-    var skipped = 0
 
     # Check model availability once
     var has_model = False
